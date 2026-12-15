@@ -5,3 +5,10 @@ class Kullanici:
    self.__parola = parola
 def giris_yap(self, parola): 
  return parola == self.__parola
+
+
+def parola_degistir(self, eski, yeni): 
+   if self.giris_yap(eski): 
+     self.__parola = yeni 
+     return True 
+   return False  
