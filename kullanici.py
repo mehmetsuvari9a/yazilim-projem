@@ -12,3 +12,6 @@ def parola_degistir(self, eski, yeni):
      self.__parola = yeni 
      return True 
    return False  
+
+def parola_guclu_mu(self): 
+  return len(self.__parola) >= 8
